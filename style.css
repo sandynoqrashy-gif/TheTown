@@ -190,7 +190,7 @@ color: blue;
 @media (max-width: 991px) {
   .about {
     flex-direction: column;
-    align-items: center;
+    
 }
   .work {
     flex-direction: column;
@@ -202,4 +202,8 @@ color: blue;
     flex-direction: column;
     align-items: center;
 }
+ .contact .contact_bottom p{
+text-align: center;
+}
+
 }
